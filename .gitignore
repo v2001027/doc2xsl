@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OCR / temp
+.easyocr/
+ocr_result.txt
+paddle_ocr.txt
+
+# Generated / duplicate outputs
+sub_sheet_names.xls
+sample_422.xls
+table_422.xls
+table_2-9-2-25_status_word_4.docx
+/表2-9-2-25_飞控机电系统状态字4.docx
+
+# Large sample binaries
+sample/**/*.npmt
+sample/**/sub.xls
+sample/**/mum.xls
+sample/**/CS_DXFJ*.xls
+sample/**/sample.docx
+sample/**/sample.png
+sample/1553sample/
+
+# Other generated xls in sample (keep explicit small outputs via negation below)
+sample/**/*.xls
+!sample/422sample/表2-9-2-25_飞控机电系统状态字4.xls
